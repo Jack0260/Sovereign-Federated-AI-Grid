@@ -3,13 +3,13 @@ import { NAV_ITEMS, type PageId } from '@/lib/constants';
 import { cn } from '@/lib/cn';
 import {
   LayoutDashboard, Network, KeyRound, Scale, ShoppingCart,
-  GitBranch, TrendingUp, Zap, FileCheck, Shield, Menu, X,
+  GitBranch, TrendingUp, Zap, FileCheck, CheckSquare, Shield, Menu, X,
 } from 'lucide-react';
 import { useState } from 'react';
 
 const ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   LayoutDashboard, Network, KeyRound, Scale, ShoppingCart,
-  GitBranch, TrendingUp, Zap, FileCheck,
+  GitBranch, TrendingUp, Zap, FileCheck, CheckSquare,
 };
 
 interface SidebarProps {
@@ -44,8 +44,8 @@ export function Sidebar({ currentPage, onNavigate, mobileOpen, onMobileClose }: 
             <Shield className="w-5 h-5" />
           </div>
           <div className="flex-1 min-w-0">
-            <h1 className="text-sm font-bold text-secondary-900 dark:text-secondary-50 tracking-tight">SOVEREIGN</h1>
-            <p className="text-[10px] text-secondary-500 dark:text-secondary-400 uppercase tracking-widest">Federated AI Grid</p>
+            <h1 className="text-sm font-bold text-secondary-900 dark:text-secondary-50 tracking-tight">NEXORA</h1>
+            <p className="text-[10px] text-secondary-500 dark:text-secondary-400 uppercase tracking-widest">Connected platform</p>
           </div>
           <button
             className="lg:hidden text-secondary-400 hover:text-secondary-600"

@@ -58,4 +58,5 @@ const PAGE_SUBTITLES: Record<PageId, string> = {
   economics: 'Cost, carbon, and compute token metering per organization',
   inference: 'On-premises edge inference simulation',
   compliance: 'Regulatory compliance, cross-border transfers, and audit artifacts',
+  todos: 'A focused space for your tasks — saved on this device',
 };

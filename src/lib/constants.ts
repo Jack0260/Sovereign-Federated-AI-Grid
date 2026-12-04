@@ -59,6 +59,7 @@ export const NAV_ITEMS = [
   { id: 'economics', label: 'Economics', icon: 'TrendingUp' },
   { id: 'inference', label: 'Edge Inference', icon: 'Zap' },
   { id: 'compliance', label: 'Compliance', icon: 'FileCheck' },
+  { id: 'todos', label: 'To-do List', icon: 'CheckSquare' },
 ] as const;
 
 export type PageId = (typeof NAV_ITEMS)[number]['id'];

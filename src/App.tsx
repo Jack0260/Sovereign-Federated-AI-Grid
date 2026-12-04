@@ -10,6 +10,7 @@ import { Registry } from '@/pages/Registry';
 import { Economics } from '@/pages/Economics';
 import { Inference } from '@/pages/Inference';
 import { Compliance } from '@/pages/Compliance';
+import { TodoList } from '@/pages/TodoList';
 import type { PageId } from '@/lib/constants';
 
 function App() {
@@ -31,6 +32,7 @@ function App() {
       {page === 'economics' && <Economics />}
       {page === 'inference' && <Inference />}
       {page === 'compliance' && <Compliance />}
+      {page === 'todos' && <TodoList />}
     </Shell>
   );
 }
